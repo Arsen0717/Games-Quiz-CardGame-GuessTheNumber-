@@ -1,0 +1,39 @@
+
+.gridgame-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.inputs {
+  margin-bottom: 20px;
+}
+
+.inputs input {
+  margin: 0 5px;
+  padding: 5px;
+  width: 120px;
+}
+
+.grid {
+  display: inline-block;
+}
+
+.grid-row {
+  display: flex;
+}
+
+.grid-cell {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  background-color: #f2f2f2;
+  transition: background-color 0.3s;
+}
+
+.grid-cell:hover {
+  background-color: #e0e0e0;
+}

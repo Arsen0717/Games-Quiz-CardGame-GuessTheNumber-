@@ -1,0 +1,26 @@
+
+.guess-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #4b4b4b;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.guess-container input {
+  padding: 6px;
+  width: 100px;
+  margin: 5px;
+}
+
+.guess-container button {
+  margin: 5px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+}

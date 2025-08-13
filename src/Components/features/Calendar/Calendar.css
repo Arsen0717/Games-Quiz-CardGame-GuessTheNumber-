@@ -1,0 +1,43 @@
+/* src/features/Calendar/Calendar.css */
+
+.calendar-container {
+  max-width: 350px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.calendar-header button {
+  padding: 5px 10px;
+  font-size: 1rem;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.calendar-day-name {
+  font-weight: bold;
+  background: #eee;
+  padding: 8px;
+}
+
+.calendar-day {
+  height: 40px;
+  line-height: 40px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  font-weight: bold;
+}
